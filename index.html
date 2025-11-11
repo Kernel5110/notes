@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes - Aplicación de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar" aria-label="Barra lateral de herramientas">
+            <button type="button" class="sidebar-add" id="nuevoBtn" aria-label="Nueva nota">+</button>
+            <ul class="sidebar-palette">
+                <li class="palette-dot dot-orange" data-color="orange" title="Naranja"></li>
+                <li class="palette-dot dot-yellow" data-color="yellow" title="Amarillo"></li>
+                <li class="palette-dot dot-purple" data-color="purple" title="Morado"></li>
+                <li class="palette-dot dot-blue" data-color="blue" title="Azul"></li>
+                <li class="palette-dot dot-green" data-color="green" title="Verde"></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <header class="content-header">
+                <h1>Tareas</h1>
+            </header>
+
+            <section class="notes-board">
+                <div class="note-form">
+                    <input type="text" id="tareaInput" placeholder="Escribe una nueva tarea...">
+                    <button type="button" id="agregarBtn">Agregar</button>
+                </div>
+
+                <div class="notes-grid" id="listaTareas"></div>
+            </section>
+        </main>
+
+        <aside class="notebooks-panel" aria-label="Panel de tareas">
+            <h2>Libretas</h2>
+            <ul class="notebook-list">
+                <li>
+                    <span class="notebook-bullet bullet-purple"></span>
+                    Diseño de producto
+                </li>
+                <li>
+                    <span class="notebook-bullet bullet-yellow"></span>
+                    Documentación UX
+                </li>
+                <li>
+                    <span class="notebook-bullet bullet-blue"></span>
+                    Ideas rápidas
+                </li>
+                <li>
+                    <span class="notebook-bullet bullet-green"></span>
+                    Notas personales
+                </li>
+            </ul>
+            <button type="button" class="create-notebook">+ Nueva libreta</button>
+        </aside>
+    </div>
+
+    <!-- Modal para editar -->
+    <div class="edit-modal" id="editModal">
+        <div class="edit-modal-content">
+            <h3>Editar nota</h3>
+            <textarea id="editTextarea" rows="4"></textarea>
+            <div class="edit-modal-actions">
+                <button type="button" id="saveEditBtn">Guardar</button>
+                <button type="button" id="cancelEditBtn">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="practica.js"></script>
+</body>
+</html>
